@@ -1,2 +1,5 @@
 # Layout-Switcher
 switch keyboard layout with hotkeys
+## Description
+### Задача на реализацию:
+1. Сделать скрипт, который будет по выделению текста и горячим клавишам транслитирировать текст на другую раскладку: ENG-RU, RU-ENG
